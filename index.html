@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kompakt – Abrechnung für Tennistrainer</title>
+<meta name="description" content="Deine Stunden stehen im Kalender. Kompakt zeigt, wer noch zahlt, und macht die Rechnung als PDF. Testphase für Tennistrainer.">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face{font-family:Outfit;src:url(assets/Outfit.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(assets/DMSans.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F0EBE5;--card:#FEFCFA;--tx:#2A2320;--mu:#6B6058;--ac:#3D6B52;--on:#FEFCFA;--ln:#d9d2ca}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1815;--card:#26221f;--tx:#F0EBE5;--mu:#b3a99f;--ac:#86BE9C;--on:#14231b;--ln:#3a3631}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.45 "DM Sans",system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:32px 16px 8px;display:flex;flex-direction:column;gap:28px}
+h1,h2{font-family:Outfit,system-ui,sans-serif;margin:0;letter-spacing:-.01em}
+h1{font-size:2rem;line-height:1.12;font-weight:600}
+h2{font-size:1.3rem;line-height:1.2;font-weight:600}
+p{margin:0}
+.mu{color:var(--mu);font-size:.92rem}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;background:var(--ac);color:var(--on);font:600 1.1rem "DM Sans",system-ui,sans-serif;border:0;border-radius:14px;padding:16px;cursor:pointer}
+[hidden]{display:none!important}
+.btn.zweit{background:transparent;color:var(--tx);border:1.5px solid var(--ln)}
+.bilder{display:flex;gap:10px;align-items:center;justify-content:center}
+.phone{flex:0 0 150px;aspect-ratio:1206/2622;border:5px solid #2A2320;border-radius:26px;overflow:hidden;background:#FEFCFA}
+.phone img{width:100%;height:100%;display:block;object-fit:cover}
+.papier{flex:1;max-width:198px;aspect-ratio:1.36;overflow:hidden;background:#fff;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.18)}
+.papier img{display:block;width:112%;margin:-9% 0 0 -6%}
+.karte{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:16px 18px}
+.karte h3{font:600 1.05rem Outfit,system-ui,sans-serif;margin:0 0 4px}
+.liste{display:flex;flex-direction:column;gap:12px}
+ol{list-style:none;counter-reset:s;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+ol li{counter-increment:s;padding-left:44px;position:relative}
+ol li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--ac);color:var(--on);font:600 1rem Outfit,system-ui,sans-serif;display:grid;place-items:center}
+ol b{display:block}
+.code{display:flex;gap:8px}
+.code input{flex:1;min-width:0;font:inherit;color:var(--tx);background:var(--card);border:1.5px solid var(--ln);border-radius:12px;padding:12px 14px}
+.code button{font:600 1rem "DM Sans",system-ui,sans-serif;background:var(--card);color:var(--tx);border:1.5px solid var(--ln);border-radius:12px;padding:0 16px;cursor:pointer}
+#gruss{color:var(--ac);font-weight:600}
+a{color:var(--ac)}
+footer{max-width:520px;margin:0 auto;padding:12px 16px 32px;font-size:.78rem;color:var(--mu);text-align:center}
+footer a{color:inherit;margin:0 6px}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <section class="liste">
+    <h1>Die Abrechnung fertig, bevor die Ferien anfangen.</h1>
+    <p>Deine Stunden stehen schon im Kalender. Kompakt zeigt dir, wer noch zahlt, und macht daraus die Rechnung als PDF. Von einem Tennistrainer für Tennistrainer.</p>
+    <a class="btn" data-tf href="#schritte">Jetzt testen</a>
+    <p class="mu">Testphase für iPhone, nur für kurze Zeit. Fehler sind möglich.</p>
+  </section>
+
+  <div class="bilder">
+    <div class="phone">
+      <picture>
+        <source srcset="assets/offen-dunkel.png" media="(prefers-color-scheme: dark)">
+        <img src="assets/offen.png" alt="Kompakt: offene Beträge je Zahler (Übungsdaten)" width="150" height="326">
+      </picture>
+    </div>
+    <div class="papier"><img src="assets/rechnung-uebung.png" alt="Fertige Rechnung als PDF (Übungsdaten)"></div>
+  </div>
+
+  <section class="liste">
+    <h2>Wann Kompakt dir hilft</h2>
+    <div class="karte"><h3>Saisonende, Ferien</h3><p>Du siehst je Zahler, was offen ist, und machst daraus die Rechnung, statt Zettel zu sortieren.</p></div>
+    <div class="karte"><h3>Abrechnung mit der Tennisschule</h3><p>Jede Schule hat ihren eigenen Stundensatz und ihre Saison. Deine Stunden stehen sauber getrennt da.</p></div>
+    <div class="karte"><h3>Die erste Rechnung an Eltern</h3><p>PDF mit fortlaufender Nummer. Mehrere Kinder einer Familie stehen auf einer Rechnung.</p></div>
+  </section>
+
+  <section class="liste" id="schritte">
+    <h2>So startest du</h2>
+    <ol>
+      <li><b>TestFlight laden</b>Die Apple-App „TestFlight“ aus dem App Store.</li>
+      <li><b>Kompakt installieren</b><span class="mu" id="schritt2">Tippe unten auf „Kompakt in TestFlight öffnen“ und dann auf „Installieren“.</span></li>
+      <li><b>App öffnen</b>Anmelden, Kalender freigeben, eine Stunde bestätigen. Dann siehst du, was offen ist, und kannst deine erste Rechnung erstellen.</li>
+    </ol>
+    <a class="btn" data-tf href="#schritte">Kompakt in TestFlight öffnen</a>
+    <p class="mu" id="tf-hinweis" hidden>Der TestFlight-Link folgt. Schreib mir bis dahin per E-Mail (unten bei „Dein Zugang“), dann bekommst du ihn direkt.</p>
+  </section>
+
+  <section class="karte liste">
+    <h3>Dein Zugang</h3>
+    <p>Kompakt braucht eine Anmeldung. Das Konto lege ich für dich an. Schreib mir kurz, mit dem Namen, den du in der App haben willst.</p>
+    <a class="btn zweit" href="mailto:tennis-guethlein@proton.me?subject=Kompakt%20testen&amp;body=Hallo%20Jakob%2C%0A%0Aich%20m%C3%B6chte%20Kompakt%20testen.%0A">Zugang per E-Mail anfragen</a>
+    <p class="mu">Das öffnet nur dein Mailprogramm. Auf dieser Seite wird nichts gesendet.</p>
+  </section>
+
+  <section class="liste">
+    <h2>Code von der Weihnachtsfeier?</h2>
+    <div class="code">
+      <input id="code" type="text" autocomplete="off" autocapitalize="off" placeholder="Dein Code" aria-label="Code von der Weihnachtsfeier">
+      <button type="button" id="codeknopf">Weiter</button>
+    </div>
+    <p id="gruss" hidden>Schön, dass du da bist. Weiter geht es bei „So startest du“.</p>
+    <p class="mu">Der Code ist nur ein freundlicher Einstieg und schützt nichts. Du kommst auch ohne ihn rein.</p>
+  </section>
+
+  <section class="karte liste">
+    <h3>Gut zu wissen</h3>
+    <p>Deine Daten liegen standardmäßig nur auf deinem iPhone. Richte deshalb die Sicherung in einem iCloud-Drive-Ordner ein (in der App unter Einstellungen, Sicherung). Sonst können sie weg sein, wenn du die App löschst oder das iPhone verlierst.</p>
+    <p>Kompakt ist noch nicht für Android und noch nicht im App Store.</p>
+    <p class="mu">Tipp: Probier erst mit Beispieldaten, bevor du Rechnungen an Kunden schickst. Kompakt ersetzt keine Steuerberatung.</p>
+  </section>
+</main>
+<footer>
+  <a href="https://jguethlein.github.io/kompakt-datenschutz/impressum.html">Impressum</a><a href="https://jguethlein.github.io/kompakt-datenschutz/">Datenschutz</a>
+  <p style="margin-top:8px">Kein Tracking, keine Cookies, keine Formulare.</p>
+</footer>
+<script>
+// EINZIGE Stelle für den TestFlight-Link (Apple: TestFlight > Gruppe > Öffentlicher Link).
+var TESTFLIGHT_LINK = "TESTFLIGHT_LINK";
+var ok = /^https:\/\/testflight\.apple\.com\/join\//.test(TESTFLIGHT_LINK);
+document.querySelectorAll("a[data-tf]").forEach(function(a){
+  if (ok) { a.href = TESTFLIGHT_LINK; }
+  else if (a.textContent.indexOf("TestFlight") > -1) { a.hidden = true; }
+});
+if (!ok) {
+  document.getElementById("tf-hinweis").hidden = false;
+  document.getElementById("schritt2").textContent = "Den Link schicke ich dir mit deinem Zugang.";
+}
+document.getElementById("codeknopf").addEventListener("click", function(){
+  document.getElementById("gruss").hidden = false;
+  document.getElementById("schritte").scrollIntoView({behavior:"smooth"});
+});
+</script>
+</body>
+</html>
