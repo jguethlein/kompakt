@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kompakt – Abrechnung für Tennistrainer</title>
-<meta name="description" content="Deine Stunden stehen im Kalender. Kompakt zeigt, wer noch zahlt, und macht die Rechnung als PDF. Testphase für Tennistrainer.">
+<title>Kompakt testen – Abrechnung für Tennistrainer</title>
+<meta name="description" content="Die Abrechnung fertig, bevor die Ferien anfangen. Kompakt für Tennistrainer, jetzt zum Test anmelden.">
 <link rel="icon" href="assets/icon.png">
 <style>
 @font-face{font-family:Outfit;src:url(assets/Outfit.ttf);font-weight:100 900;font-display:swap}
@@ -42,88 +42,56 @@ a{color:var(--ac)}
 footer{max-width:520px;margin:0 auto;padding:12px 16px 32px;font-size:.78rem;color:var(--mu);text-align:center}
 footer a{color:inherit;margin:0 6px}
 :focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+
+.mail{font:600 1rem ui-monospace,Menlo,monospace;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:8px 10px;user-select:all;-webkit-user-select:all;word-break:break-all;display:block;text-align:center}
+.klein{text-align:center}
+.zl{text-align:center;font-size:.92rem}
+.gruss{color:var(--ac);font-weight:600}
+h1.gross{font-size:2.2rem}
+.sub{font-size:1.1rem}
+.nav{font-size:.92rem}
+
+.mail{font:600 1rem ui-monospace,Menlo,monospace;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:8px 10px;user-select:all;-webkit-user-select:all;word-break:break-all;display:block;text-align:center}
+.klein{text-align:center}
+.zl{text-align:center;font-size:.92rem}
+.gruss{color:var(--ac);font-weight:600}
+h1.gross{font-size:2.2rem}
+.sub{font-size:1.1rem}
+.nav{font-size:.92rem}
 </style>
 </head>
 <body>
 <main>
-  <section class="liste">
-    <h1>Die Abrechnung fertig, bevor die Ferien anfangen.</h1>
-    <p>Deine Stunden stehen schon im Kalender. Kompakt zeigt dir, wer noch zahlt, und macht daraus die Rechnung als PDF. Von einem Tennistrainer für Tennistrainer.</p>
-    <a class="btn" data-tf href="#schritte">Jetzt testen</a>
-    <p class="mu">Testphase für iPhone, nur für kurze Zeit. Fehler sind möglich.</p>
+<section class="liste">
+    <h1 class="gross">Die Abrechnung fertig, bevor die Ferien anfangen.</h1>
+    <p class="sub">Deine Stunden stehen im Kalender. Kompakt macht daraus die Rechnung.</p>
   </section>
-
-  <div class="bilder">
-    <div class="phone">
-      <picture>
-        <source srcset="assets/offen-dunkel.png" media="(prefers-color-scheme: dark)">
-        <img src="assets/offen.png" alt="Kompakt: offene Beträge je Zahler (Übungsdaten)" width="150" height="326">
-      </picture>
-    </div>
-    <div class="papier"><img src="assets/rechnung-uebung.png" alt="Fertige Rechnung als PDF (Übungsdaten)"></div>
+  <div class="liste">
+    <a class="btn" id="anmelden" href="mailto:tennis-guethlein@proton.me?subject=Kompakt%20testen&amp;body=Hallo%20Jakob%2C%0D%0Aich%20m%C3%B6chte%20Kompakt%20testen.%0D%0A%0D%0A%3E%3E%3E%20MEIN%20NAME%20%28f%C3%BCr%20mein%20Konto%29%3A%20________%0D%0A%3E%3E%3E%20Tennisschule%20/%20Verein%3A%20________%0D%0A%3E%3E%3E%20iPhone-Modell%3A%20________%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe">Zum Test anmelden</a>
+    <p class="mu klein">Das öffnet dein Mailprogramm. Schick die Mail ab, danach geht es hier weiter.</p>
+    <p class="mu klein">Falls sich kein Mailprogramm öffnet, schreib an:</p>
+    <span class="mail" id="adr">tennis-guethlein@proton.me</span>
+    <button class="btn zweit" type="button" id="kopie">Adresse kopieren</button>
   </div>
-
-  <section class="liste">
-    <h2>Wann Kompakt dir hilft</h2>
-    <div class="karte"><h3>Saisonende, Ferien</h3><p>Du siehst je Zahler, was offen ist, und machst daraus die Rechnung, statt Zettel zu sortieren.</p></div>
-    <div class="karte"><h3>Abrechnung mit der Tennisschule</h3><p>Jede Schule hat ihren eigenen Stundensatz und ihre Saison. Deine Stunden stehen sauber getrennt da.</p></div>
-    <div class="karte"><h3>Die erste Rechnung an Eltern</h3><p>PDF mit fortlaufender Nummer. Mehrere Kinder einer Familie stehen auf einer Rechnung.</p></div>
-  </section>
-
-  <section class="liste" id="schritte">
-    <h2>So startest du</h2>
-    <ol>
-      <li><b>TestFlight laden</b>Die Apple-App „TestFlight“ aus dem App Store.</li>
-      <li><b>Kompakt installieren</b><span class="mu" id="schritt2">Tippe unten auf „Kompakt in TestFlight öffnen“ und dann auf „Installieren“.</span></li>
-      <li><b>App öffnen</b>Anmelden, Kalender freigeben, eine Stunde bestätigen. Dann siehst du, was offen ist, und kannst deine erste Rechnung erstellen.</li>
-    </ol>
-    <a class="btn" data-tf href="#schritte">Kompakt in TestFlight öffnen</a>
-    <p class="mu" id="tf-hinweis" hidden>Der TestFlight-Link folgt. Schreib mir bis dahin per E-Mail (unten bei „Dein Zugang“), dann bekommst du ihn direkt.</p>
-  </section>
-
-  <section class="karte liste">
-    <h3>Dein Zugang</h3>
-    <p>Kompakt braucht eine Anmeldung. Das Konto lege ich für dich an. Schreib mir kurz, mit dem Namen, den du in der App haben willst.</p>
-    <a class="btn zweit" href="mailto:tennis-guethlein@proton.me?subject=Kompakt%20testen&amp;body=Hallo%20Jakob%2C%0A%0Aich%20m%C3%B6chte%20Kompakt%20testen.%0A">Zugang per E-Mail anfragen</a>
-    <p class="mu">Das öffnet nur dein Mailprogramm. Auf dieser Seite wird nichts gesendet.</p>
-  </section>
-
-  <section class="liste">
-    <h2>Code von der Weihnachtsfeier?</h2>
-    <div class="code">
-      <input id="code" type="text" autocomplete="off" autocapitalize="off" placeholder="Dein Code" aria-label="Code von der Weihnachtsfeier">
-      <button type="button" id="codeknopf">Weiter</button>
-    </div>
-    <p id="gruss" hidden>Schön, dass du da bist. Weiter geht es bei „So startest du“.</p>
-    <p class="mu">Der Code ist nur ein freundlicher Einstieg und schützt nichts. Du kommst auch ohne ihn rein.</p>
-  </section>
-
-  <section class="karte liste">
-    <h3>Gut zu wissen</h3>
-    <p>Deine Daten liegen standardmäßig nur auf deinem iPhone. Richte deshalb die Sicherung in einem iCloud-Drive-Ordner ein (in der App unter Einstellungen, Sicherung). Sonst können sie weg sein, wenn du die App löschst oder das iPhone verlierst.</p>
-    <p>Kompakt ist noch nicht für Android und noch nicht im App Store.</p>
-    <p class="mu">Tipp: Probier erst mit Beispieldaten, bevor du Rechnungen an Kunden schickst. Kompakt ersetzt keine Steuerberatung.</p>
-  </section>
+  <p class="mu klein">Die Testphase dauert 90 Tage.</p>
+  <a class="btn zweit" data-tf href="#" hidden>Direkt in TestFlight öffnen</a>
+  <p class="zl nav"><a href="info.html">Mehr zur App</a></p>
 </main>
 <footer>
   <a href="https://jguethlein.github.io/kompakt-datenschutz/impressum.html">Impressum</a><a href="https://jguethlein.github.io/kompakt-datenschutz/">Datenschutz</a>
   <p style="margin-top:8px">Kein Tracking, keine Cookies, keine Formulare.</p>
 </footer>
 <script>
-// EINZIGE Stelle für den TestFlight-Link (Apple: TestFlight > Gruppe > Öffentlicher Link).
 var TESTFLIGHT_LINK = "TESTFLIGHT_LINK";
 var ok = /^https:\/\/testflight\.apple\.com\/join\//.test(TESTFLIGHT_LINK);
-document.querySelectorAll("a[data-tf]").forEach(function(a){
-  if (ok) { a.href = TESTFLIGHT_LINK; }
-  else if (a.textContent.indexOf("TestFlight") > -1) { a.hidden = true; }
-});
-if (!ok) {
-  document.getElementById("tf-hinweis").hidden = false;
-  document.getElementById("schritt2").textContent = "Den Link schicke ich dir mit deinem Zugang.";
-}
-document.getElementById("codeknopf").addEventListener("click", function(){
-  document.getElementById("gruss").hidden = false;
-  document.getElementById("schritte").scrollIntoView({behavior:"smooth"});
+document.querySelectorAll("a[data-tf]").forEach(function(a){ if (ok) { a.href = TESTFLIGHT_LINK; a.hidden = false; } });
+var an = document.getElementById("anmelden");
+if (an) an.addEventListener("click", function(){ setTimeout(function(){ location.href = "danke.html"; }, 1500); });
+var kp = document.getElementById("kopie");
+if (kp) kp.addEventListener("click", function(){
+  var t = document.getElementById("adr").textContent;
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(function(){ kp.textContent = "Kopiert"; }, function(){ kp.textContent = "Bitte Adresse antippen und kopieren"; });
+  else { var r = document.createRange(); r.selectNodeContents(document.getElementById("adr")); var s = getSelection(); s.removeAllRanges(); s.addRange(r); kp.textContent = "Markiert: jetzt kopieren"; }
 });
 </script>
 </body>

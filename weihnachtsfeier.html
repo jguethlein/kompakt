@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schön, dass du da warst – Kompakt</title>
+<meta name="description" content="Kompakt für Tennistrainer: Von einem Trainer für Trainer. Zum Test anmelden.">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face{font-family:Outfit;src:url(assets/Outfit.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(assets/DMSans.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F0EBE5;--card:#FEFCFA;--tx:#2A2320;--mu:#6B6058;--ac:#3D6B52;--on:#FEFCFA;--ln:#d9d2ca}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1815;--card:#26221f;--tx:#F0EBE5;--mu:#b3a99f;--ac:#86BE9C;--on:#14231b;--ln:#3a3631}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.45 "DM Sans",system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:32px 16px 8px;display:flex;flex-direction:column;gap:28px}
+h1,h2{font-family:Outfit,system-ui,sans-serif;margin:0;letter-spacing:-.01em}
+h1{font-size:2rem;line-height:1.12;font-weight:600}
+h2{font-size:1.3rem;line-height:1.2;font-weight:600}
+p{margin:0}
+.mu{color:var(--mu);font-size:.92rem}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;background:var(--ac);color:var(--on);font:600 1.1rem "DM Sans",system-ui,sans-serif;border:0;border-radius:14px;padding:16px;cursor:pointer}
+[hidden]{display:none!important}
+.btn.zweit{background:transparent;color:var(--tx);border:1.5px solid var(--ln)}
+.bilder{display:flex;gap:10px;align-items:center;justify-content:center}
+.phone{flex:0 0 150px;aspect-ratio:1206/2622;border:5px solid #2A2320;border-radius:26px;overflow:hidden;background:#FEFCFA}
+.phone img{width:100%;height:100%;display:block;object-fit:cover}
+.papier{flex:1;max-width:198px;aspect-ratio:1.36;overflow:hidden;background:#fff;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.18)}
+.papier img{display:block;width:112%;margin:-9% 0 0 -6%}
+.karte{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:16px 18px}
+.karte h3{font:600 1.05rem Outfit,system-ui,sans-serif;margin:0 0 4px}
+.liste{display:flex;flex-direction:column;gap:12px}
+ol{list-style:none;counter-reset:s;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+ol li{counter-increment:s;padding-left:44px;position:relative}
+ol li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--ac);color:var(--on);font:600 1rem Outfit,system-ui,sans-serif;display:grid;place-items:center}
+ol b{display:block}
+.code{display:flex;gap:8px}
+.code input{flex:1;min-width:0;font:inherit;color:var(--tx);background:var(--card);border:1.5px solid var(--ln);border-radius:12px;padding:12px 14px}
+.code button{font:600 1rem "DM Sans",system-ui,sans-serif;background:var(--card);color:var(--tx);border:1.5px solid var(--ln);border-radius:12px;padding:0 16px;cursor:pointer}
+#gruss{color:var(--ac);font-weight:600}
+a{color:var(--ac)}
+footer{max-width:520px;margin:0 auto;padding:12px 16px 32px;font-size:.78rem;color:var(--mu);text-align:center}
+footer a{color:inherit;margin:0 6px}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+
+.mail{font:600 1rem ui-monospace,Menlo,monospace;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:8px 10px;user-select:all;-webkit-user-select:all;word-break:break-all;display:block;text-align:center}
+.klein{text-align:center}
+.zl{text-align:center;font-size:.92rem}
+.gruss{color:var(--ac);font-weight:600}
+h1.gross{font-size:2.2rem}
+.sub{font-size:1.1rem}
+.nav{font-size:.92rem}
+
+.mail{font:600 1rem ui-monospace,Menlo,monospace;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:8px 10px;user-select:all;-webkit-user-select:all;word-break:break-all;display:block;text-align:center}
+.klein{text-align:center}
+.zl{text-align:center;font-size:.92rem}
+.gruss{color:var(--ac);font-weight:600}
+h1.gross{font-size:2.2rem}
+.sub{font-size:1.1rem}
+.nav{font-size:.92rem}
+</style>
+</head>
+<body>
+<main>
+<section class="liste">
+    <p class="gruss">Schön, dass du da warst.</p>
+    <h1 class="gross">Die Abrechnung fertig, bevor die Ferien anfangen.</h1>
+    <p class="sub">Kompakt: Von einem Trainer für Trainer. Deine Stunden stehen im Kalender, Kompakt macht daraus die Rechnung.</p>
+  </section>
+  <div class="liste">
+    <a class="btn" id="anmelden" href="mailto:tennis-guethlein@proton.me?subject=Kompakt%20testen%20%E2%80%93%20Weihnachtsfeier&amp;body=Hallo%20Jakob%2C%0D%0Aich%20m%C3%B6chte%20Kompakt%20testen.%0D%0A%0D%0A%3E%3E%3E%20MEIN%20NAME%20%28f%C3%BCr%20mein%20Konto%29%3A%20________%0D%0A%3E%3E%3E%20Tennisschule%20/%20Verein%3A%20________%0D%0A%3E%3E%3E%20iPhone-Modell%3A%20________%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe">Zum Test anmelden</a>
+    <p class="mu klein">Das öffnet dein Mailprogramm. Schick die Mail ab, danach geht es hier weiter.</p>
+    <p class="mu klein">Falls sich kein Mailprogramm öffnet, schreib an:</p>
+    <span class="mail" id="adr">tennis-guethlein@proton.me</span>
+    <button class="btn zweit" type="button" id="kopie">Adresse kopieren</button>
+  </div>
+  <section class="liste">
+    <h2>In 3 Schritten</h2>
+    <ol>
+      <li><b>Anmelden</b>Mail abschicken, ich richte deinen Zugang ein.</li>
+      <li><b>Installieren</b>Du bekommst den TestFlight-Link und dein Login per Mail.</li>
+      <li><b>Erste Rechnung</b>Anmelden, Kalender freigeben, eine Stunde bestätigen.</li>
+    </ol>
+  </section>
+  <p class="mu klein">Die Testphase dauert 90 Tage.</p>
+  <p class="zl nav"><a href="info.html">Mehr zur App</a></p>
+</main>
+<footer>
+  <a href="https://jguethlein.github.io/kompakt-datenschutz/impressum.html">Impressum</a><a href="https://jguethlein.github.io/kompakt-datenschutz/">Datenschutz</a>
+  <p style="margin-top:8px">Kein Tracking, keine Cookies, keine Formulare.</p>
+</footer>
+<script>
+var an = document.getElementById("anmelden");
+if (an) an.addEventListener("click", function(){ setTimeout(function(){ location.href = "danke.html"; }, 1500); });
+var kp = document.getElementById("kopie");
+if (kp) kp.addEventListener("click", function(){
+  var t = document.getElementById("adr").textContent;
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(function(){ kp.textContent = "Kopiert"; }, function(){ kp.textContent = "Bitte Adresse antippen und kopieren"; });
+  else { var r = document.createRange(); r.selectNodeContents(document.getElementById("adr")); var s = getSelection(); s.removeAllRanges(); s.addRange(r); kp.textContent = "Markiert: jetzt kopieren"; }
+});
+</script>
+</body>
+</html>
